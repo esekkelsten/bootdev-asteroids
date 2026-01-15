@@ -44,7 +44,7 @@ def main():
                 if i.collides_with(s):
                     log_event("asteroid_shot")
                     s.kill()
-                    i.kill()
+                    i.split()
         for group in drawable:
             group.draw(screen)
         pygame.display.flip()
